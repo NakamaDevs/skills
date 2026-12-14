@@ -56,6 +56,24 @@ They also add Codex interface metadata and explicit invocation controls.
 | --- | --- | --- |
 | [`NakamaDevs/atode`](https://github.com/NakamaDevs/atode/tree/dc0c6a76f61abe73b5da333a981a9519ad07aee9) | `dc0c6a76f61abe73b5da333a981a9519ad07aee9` | `write-gherkin-criteria` adapts `scripts/lint_gherkin.py` for other projects and includes `.gherkin-lintrc` as [optional rules](skills/write-gherkin-criteria/assets/gherkin-lintrc.json). See the [MIT license](skills/write-gherkin-criteria/LICENSE). |
 | `NakamaDevs/Kaicho` | `1367d6b2b303d51e95fa6c1681b1dfcc6ca15d0b` | Symphony repository audit, bootstrap, and pilot validation skills |
+| [`NakamaDevs/genkan`](https://github.com/NakamaDevs/genkan/tree/360de6f44f3c1cbc62fcec41bcf1312e80f789b3) | `360de6f44f3c1cbc62fcec41bcf1312e80f789b3` | `build-jaspr-shadcn-site` adapts `lib/build.dart`, `lib/src/site.dart`, `tool/build.dart`, and `styles/site.tw.css` into [a template](skills/build-jaspr-shadcn-site/assets/template). |
+
+## Package forks that skills use
+
+These forks hold Dart packages, not skills. The owner asked for them on
+2026-12-14, to keep the source under NakamaDevs control if an upstream
+repository goes away. No fork has a local change.
+
+| Fork | Upstream | Pinned revision | License | Used by |
+| --- | --- | --- | --- | --- |
+| [`NakamaDevs/shadcn_jaspr`](https://github.com/NakamaDevs/shadcn_jaspr) | [`AurelVU/shadcn_jaspr`](https://github.com/AurelVU/shadcn_jaspr) | `255e7536a94f44f17e0197bf76b648e75bcca9dc` (release 0.4.3) | MIT | `build-jaspr-shadcn-site` |
+| [`NakamaDevs/shad`](https://github.com/NakamaDevs/shad) | [`serverpod/shad`](https://github.com/serverpod/shad) | `f122003f3a4a4056f5cda2141f2eafbeb932c5b0` (release 1.0.2) | MIT | `build-flutter-shad-ui` |
+
+`skills/build-jaspr-shadcn-site/assets/template/styles/site.tw.css` follows
+`web/styles/globals.tw.css` of shadcn_jaspr at the pinned revision. Its
+[MIT license](skills/build-jaspr-shadcn-site/third-party-license-shadcn-jaspr.txt)
+is in the skill. The `shad` fork has its own skill, `shad-overview`. This
+catalog does not copy it.
 
 ## Reference-only sources
 
