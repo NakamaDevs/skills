@@ -56,7 +56,7 @@ They also add Codex interface metadata and explicit invocation controls.
 | --- | --- | --- |
 | [`NakamaDevs/atode`](https://github.com/NakamaDevs/atode/tree/dc0c6a76f61abe73b5da333a981a9519ad07aee9) | `dc0c6a76f61abe73b5da333a981a9519ad07aee9` | `write-gherkin-criteria` adapts `scripts/lint_gherkin.py` for other projects and includes `.gherkin-lintrc` as [optional rules](skills/write-gherkin-criteria/assets/gherkin-lintrc.json). See the [MIT license](skills/write-gherkin-criteria/LICENSE). |
 | `NakamaDevs/Kaicho` | `1367d6b2b303d51e95fa6c1681b1dfcc6ca15d0b` | Symphony repository audit, bootstrap, and pilot validation skills |
-| [`NakamaDevs/genkan`](https://github.com/NakamaDevs/genkan/tree/360de6f44f3c1cbc62fcec41bcf1312e80f789b3) | `360de6f44f3c1cbc62fcec41bcf1312e80f789b3` | `build-jaspr-shadcn-site` adapts `lib/build.dart`, `lib/src/site.dart`, `tool/build.dart`, and `styles/site.tw.css` into [a template](skills/build-jaspr-shadcn-site/assets/template). |
+| [`NakamaDevs/genkan`](https://github.com/NakamaDevs/genkan/tree/cd6f429ae501e34c6548f6e2bf6fc45f85845486) | `cd6f429ae501e34c6548f6e2bf6fc45f85845486` | `build-jaspr-shadcn-site` adapts `lib/build.dart`, `lib/src/site.dart`, `tool/build.dart`, and `styles/site.tw.css` into [a template](skills/build-jaspr-shadcn-site/assets/template). |
 
 ## Package forks that skills use
 
