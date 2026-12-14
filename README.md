@@ -41,6 +41,21 @@ Set `SKILLS_AGENTS` to a space-separated agent list.
 
 ## Structure
 
+### Gherkin acceptance criteria
+
+Use [`write-gherkin-criteria`](skills/write-gherkin-criteria/SKILL.md) to write,
+convert or check acceptance criteria. It keeps the original IDs and links to
+test evidence. The offline checker can also export Cucumber `.feature` files.
+
+```sh
+npx skills add NakamaDevs/skills --skill write-gherkin-criteria --global --agent codex --yes
+```
+
+Example request
+
+> Use $write-gherkin-criteria to convert the acceptance criteria in `docs/specs`.
+> Keep the IDs and proof notes. Check the result and report any missing cases.
+
 ### Conversational working documents
 
 Use [`write-colleague-notes`](skills/write-colleague-notes/SKILL.md) for role
