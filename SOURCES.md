@@ -54,6 +54,7 @@ They also add Codex interface metadata and explicit invocation controls.
 
 | Source | Revision | Local content |
 | --- | --- | --- |
+| [`NakamaDevs/atode`](https://github.com/NakamaDevs/atode/tree/dc0c6a76f61abe73b5da333a981a9519ad07aee9) | `dc0c6a76f61abe73b5da333a981a9519ad07aee9` | `write-gherkin-criteria` adapts `scripts/lint_gherkin.py` for other projects and includes `.gherkin-lintrc` as [optional rules](skills/write-gherkin-criteria/assets/gherkin-lintrc.json). See the [MIT license](skills/write-gherkin-criteria/LICENSE). |
 | `NakamaDevs/Kaicho` | `1367d6b2b303d51e95fa6c1681b1dfcc6ca15d0b` | Symphony repository audit, bootstrap, and pilot validation skills |
 
 ## Reference-only sources

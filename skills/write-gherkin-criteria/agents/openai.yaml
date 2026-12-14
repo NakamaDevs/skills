@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Gherkin Criteria"
+  short_description: "Write, convert and lint Gherkin acceptance criteria"
+  default_prompt: "Use $write-gherkin-criteria to convert these acceptance criteria to Gherkin, keep their IDs and evidence, and check the result."
