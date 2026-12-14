@@ -1,0 +1,25 @@
+name: shad_template
+description: The start of a Flutter app that uses shad components.
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ^3.14.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # The NakamaDevs fork of serverpod/shad, pinned to one commit. This commit
+  # is the upstream release 1.0.2.
+  shad:
+    git:
+      url: https://github.com/NakamaDevs/shad.git
+      ref: f122003f3a4a4056f5cda2141f2eafbeb932c5b0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: false

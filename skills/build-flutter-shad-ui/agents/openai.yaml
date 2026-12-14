@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Flutter Shad UI"
+  short_description: "Build and theme Flutter screens with shad components"
+  default_prompt: "Use $build-flutter-shad-ui to add shad components, a brand theme, and widget tests to this Flutter app."

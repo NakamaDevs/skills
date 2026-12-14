@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Jaspr Shadcn Site"
+  short_description: "Build a static Dart site with Jaspr and shadcn components"
+  default_prompt: "Use $build-jaspr-shadcn-site to add a static Jaspr site with shadcn_jaspr components and a Tailwind stylesheet."

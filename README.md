@@ -99,6 +99,30 @@ npx skills add NakamaDevs/skills \
   --global --agent codex --agent claude-code --yes
 ```
 
+### shadcn components in Dart
+
+Use [`build-jaspr-shadcn-site`](skills/build-jaspr-shadcn-site/SKILL.md) for a
+static website with Jaspr, shadcn_jaspr components, and the Tailwind CSS
+standalone CLI. It is the approach of `NakamaDevs/genkan`. The page needs no
+JavaScript, and the build needs no Node.
+
+Use [`build-flutter-shad-ui`](skills/build-flutter-shad-ui/SKILL.md) for a
+Flutter app with the `shad` package. It gives the theme file, the rules, and
+the widget tests.
+
+Each skill has a template that passed its tests. Each skill gets its package
+from a NakamaDevs fork that is pinned to one commit. [SOURCES.md](SOURCES.md)
+names the forks.
+
+```sh
+npx skills add NakamaDevs/skills \
+  --skill build-jaspr-shadcn-site \
+  --skill build-flutter-shad-ui \
+  --global --agent codex --agent claude-code --yes
+```
+
+Ask: "Use $build-flutter-shad-ui to add a settings screen with shad components."
+
 ### Open Chrome in a specific profile (macOS)
 
 Use [`open-chrome-profile`](skills/open-chrome-profile/SKILL.md) to open a URL in

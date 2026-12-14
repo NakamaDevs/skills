@@ -1,0 +1,26 @@
+name: shadcn_site_template
+description: The start of a static site with Jaspr and shadcn_jaspr.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.14.1
+
+dependencies:
+  jaspr: 0.23.5
+  # The NakamaDevs fork of AurelVU/shadcn_jaspr, pinned to one commit. This
+  # commit is the upstream release 0.4.3.
+  shadcn_jaspr:
+    git:
+      url: https://github.com/NakamaDevs/shadcn_jaspr.git
+      ref: 255e7536a94f44f17e0197bf76b648e75bcca9dc
+
+dev_dependencies:
+  lints: 6.1.0
+  test: 1.33.0
+
+# shadcn_jaspr 0.4.3 asks for jaspr ^0.22.0. Its components compile and
+# render with jaspr 0.23.5, and the tests prove it. Remove this when the
+# fork accepts jaspr 0.23.
+dependency_overrides:
+  jaspr: 0.23.5

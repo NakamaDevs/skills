@@ -1,0 +1,101 @@
+/*
+ * The theme of the site. It follows the theme file of shadcn_jaspr 0.4.3
+ * (web/styles/globals.tw.css, MIT) with these changes:
+ *
+ * - No automatic source scan. lib/build.dart names each source, so the
+ *   stylesheet holds only the classes that the site uses.
+ * - No tw-animate-css. The site has no component that moves.
+ * - Dark colors follow the system setting, because the site has no
+ *   JavaScript that could set a `.dark` class.
+ * - A system font stack. The page loads no font from another host.
+ *
+ * Change the oklch values under :root to set the brand colors.
+ */
+@import "tailwindcss" source(none);
+
+@custom-variant dark (@media (prefers-color-scheme: dark));
+
+@theme inline {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Helvetica Neue", "Noto Sans", "Hiragino Sans", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: oklch(0.985 0.004 90);
+  --foreground: oklch(0.22 0.07 272);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.07 272);
+  --primary: oklch(0.22 0.07 272);
+  --primary-foreground: oklch(0.985 0.004 90);
+  --secondary: oklch(0.95 0.01 272);
+  --secondary-foreground: oklch(0.22 0.07 272);
+  --muted: oklch(0.955 0.006 90);
+  --muted-foreground: oklch(0.47 0.03 272);
+  --accent: oklch(0.95 0.01 272);
+  --accent-foreground: oklch(0.22 0.07 272);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.9 0.01 272);
+  --input: oklch(0.9 0.01 272);
+  --ring: oklch(0.6 0.05 272);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: oklch(0.17 0.04 272);
+    --foreground: oklch(0.97 0.004 90);
+    --card: oklch(0.22 0.05 272);
+    --card-foreground: oklch(0.97 0.004 90);
+    --primary: oklch(0.97 0.004 90);
+    --primary-foreground: oklch(0.2 0.06 272);
+    --secondary: oklch(0.29 0.05 272);
+    --secondary-foreground: oklch(0.97 0.004 90);
+    --muted: oklch(0.25 0.04 272);
+    --muted-foreground: oklch(0.76 0.03 272);
+    --accent: oklch(0.32 0.05 272);
+    --accent-foreground: oklch(0.97 0.004 90);
+    --destructive: oklch(0.704 0.191 22.216);
+    --border: oklch(1 0 0 / 12%);
+    --input: oklch(1 0 0 / 16%);
+    --ring: oklch(0.6 0.05 272);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+    font-synthesis-weight: none;
+    text-rendering: optimizeLegibility;
+  }
+}
