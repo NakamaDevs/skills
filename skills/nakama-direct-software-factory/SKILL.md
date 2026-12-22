@@ -41,7 +41,7 @@ Name issues by identifier and title. Link every item. Under 60 lines.
    Start the manager from the worktree it owns:
 
    ```sh
-   rex run -s "$REX_SESSION" -c <worktree> --label <issue>-<agent> --keep-open --focus=false --json -- claude --agent <name> --name <label>
+   rex run -s "$REX_BLOCK" -c <worktree> --label <issue>-<agent> --keep-open --focus=false --json -- claude --agent <name> --name <label>
    ```
 
    Give it the issue identifier, the boundary, and the known traps. Save
