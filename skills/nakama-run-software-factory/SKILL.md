@@ -62,7 +62,7 @@ shells are not visible to a person. Rex tabs are.
 Start a role agent in a new Rex tab from the worktree it owns:
 
 ```sh
-rex run -s "$REX_SESSION" -c <worktree> --label <issue>-<agent> --keep-open --focus=false --json -- claude --agent <name> --name <label>
+rex run -s "$REX_BLOCK" -c <worktree> --label <issue>-<agent> --keep-open --focus=false --json -- claude --agent <name> --name <label>
 ```
 
 The JSON result lists the new block in `.block_ids[0]`. Read the agent's
